@@ -99,17 +99,6 @@ I build real-time data and AI systems that turn raw signals into decisions — s
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Varad017&show_icons=true&include_all_commits=true&bg_color=0C0805&title_color=CAA378&text_color=DFD1C2&icon_color=CAA378&border_color=3D2417" alt="Varad017's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varad017&layout=compact&langs_count=8&bg_color=0C0805&title_color=CAA378&text_color=DFD1C2&border_color=3D2417" alt="Top languages" />
-
-</div>
-
----
-
 <div align="center">
 
 📍 Ponda, Goa, India · Open to remote & relocation
